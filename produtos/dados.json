@@ -1,0 +1,88 @@
+{
+  "produtos": [
+    {
+      "id": 1,
+      "name": "Colar de Pérolas",
+      "description": "Elegante colar de pérolas naturais com fecho em ouro 18k.",
+      "price": "R$ 299,90",
+      "image": "https://images.unsplash.com/photo-1599643478517-a313f52db5bf?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1769&q=80",
+      "details": [
+        "Material: Pérolas naturais e ouro 18k",
+        "Comprimento: 45 cm",
+        "Fecho: Safety clasp",
+        "Garantia: 12 meses",
+        "Entrega: 5 dias úteis"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Brincos de Diamante",
+      "description": "Brincos em prata 925 com diamantes naturais.",
+      "price": "R$ 199,90",
+      "image": "https://images.unsplash.com/photo-1605100804763-247f67b3557e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1770&q=80",
+      "details": [
+        "Material: Prata 925 e diamantes naturais",
+        "Tamanho: 1,2 cm",
+        "Peso: 2,3 gramas",
+        "Garantia: 12 meses",
+        "Entrega: 3 dias úteis"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Anel Solitário",
+      "description": "Anel em ouro amarelo 18k com pedra central destacada.",
+      "price": "R$ 399,90",
+      "image": "https://images.unsplash.com/photo-1605100804763-247f67b3557e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1770&q=80",
+      "details": [
+        "Material: Ouro 18k",
+        "Pedra: Zircônia branca",
+        "Tamanho: Ajustável",
+        "Garantia: 12 meses",
+        "Entrega: 7 dias úteis"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Pulseira Tennis",
+      "description": "Pulseira em ouro branco com pedras cravadas.",
+      "price": "R$ 259,90",
+      "image": "https://images.unsplash.com/photo-1605100804763-247f67b3557e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1770&q=80",
+      "details": [
+        "Material: Ouro branco 18k",
+        "Comprimento: 18 cm",
+        "Tipo de fecho: Fivela",
+        "Garantia: 12 meses",
+        "Entrega: 5 dias úteis"
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Conjunto Ametista",
+      "description": "Conjunto de colar e brincos com ametista e prata.",
+      "price": "R$ 349,90",
+      "image": "https://images.unsplash.com/photo-1605100804763-247f67b3557e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1770&q=80",
+      "details": [
+        "Material: Prata 925 e ametista natural",
+        "Conteúdo: Colar + Brincos",
+        "Garantia: 12 meses",
+        "Embalagem: Presenteável",
+        "Entrega: 4 dias úteis"
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Argolas Douradas",
+      "description": "Argolas em ouro amarelo 18k com design moderno.",
+      "price": "R$ 149,90",
+      "image": "https://images.unsplash.com/photo-1605100804763-247f67b3557e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1770&q=80",
+      "details": [
+        "Material: Ouro amarelo 18k",
+        "Diâmetro: 3 cm",
+        "Peso: 4,2 gramas",
+        "Garantia: 12 meses",
+        "Entrega: 3 dias úteis"
+      ]
+    }
+  ]
+}

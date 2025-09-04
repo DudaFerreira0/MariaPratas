@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maria Pratas - Elegância em Cada Detalhe</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Raleway:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- cabeçalho e navegação -->
+    <header>
+        <div class="container">
+            <div class="logo" onclick="scrollToTop()">
+                <h1>Maria Pratas</h1>
+                <span>Elegância em Cada Detalhe</span>
+            </div>
+            <nav>
+                <ul id="navMenu">
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#produtos">Produtos</a></li>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+            <div class="mobile-menu" id="mobileMenu">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- hero section -->
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h2 class="fade-in">Jóias que Contam Histórias</h2>
+            <p class="fade-in delay-1">Peças exclusivas que refletem sua personalidade e elegância</p>
+            <a href="#produtos" class="btn fade-in delay-2">Ver Coleção</a>
+        </div>
+    </section>
+
+    <!-- produtos em destaque -->
+    <section id="produtos" class="products">
+        <div class="container">
+            <h2>Nossas Jóias</h2>
+            <div class="products-grid" id="productsGrid">
+                <!-- produtos serão carregados via javascript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- sobre a loja -->
+    <section id="sobre" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>Sobre a Maria Pratas</h2>
+                    <p>Na Maria Pratas, acreditamos que cada peça conta uma história. Nossas jóias são cuidadosamente selecionadas para oferecer qualidade, beleza e significado especial.</p>
+                    <p>Trabalhamos com os melhores materiais e artesãos para garantir que cada peça seja única e especial, assim como você.</p>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1770&q=80" alt="Sobre a Maria Pratas">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- contato -->
+    <section id="contato" class="contact">
+        <div class="container">
+            <h2>Entre em Contato</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Informações de Contato</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Rua das Joias, 123 - Centro</p>
+                    <p><i class="fas fa-phone"></i> (31) 99759-5515</p>
+                    <p><i class="fas fa-envelope"></i> contato@mariapratas.com.br</p>
+                    <div class="social-icons">
+                        <a href="https://wa.me/5531997595515" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <h3>Envie uma Mensagem</h3>
+                    <form action="https://formsubmit.co/pratasmariia@gmail.com" method="POST">
+                        <input type="hidden" name="_next" value="https://mariapratas.com.br/obrigado.html">
+                        <input type="hidden" name="_subject" value="Novo contato do site Maria Pratas">
+                        <input type="hidden" name="_captcha" value="false">
+                        
+                        <input type="text" name="name" placeholder="Seu nome" required>
+                        <input type="email" name="email" placeholder="Seu e-mail" required>
+                        <textarea name="message" placeholder="Sua mensagem" rows="5" required></textarea>
+                        <button type="submit">Enviar Mensagem</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Maria Pratas - Todos os direitos reservados</p>
+        </div>
+    </footer>
+
+    <!-- Modal para detalhes dos produtos -->
+    <div class="product-modal" id="productModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="modalTitle">Detalhes do Produto</h3> 
+                <button class="close-modal" id="closeModal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="modal-image">
+                    <img id="modalImage" src="" alt="Produto">
+                </div>
+                <div class="modal-info">
+                    <h4 id="modalProductName"></h4>
+                    <div class="modal-price" id="modalPrice"></div>
+                    <p class="modal-description" id="modalDescription"></p>
+                    
+                    <div class="product-details">
+                        <h5>Detalhes do Produto</h5>
+                        <ul id="modalDetails">
+                            <!-- Os detalhes serão preenchidos via JavaScript -->
+                        </ul>
+                    </div>
+                    
+                    <div class="modal-actions">
+                        <a href="#" class="btn-whatsapp" id="whatsappLink">
+                            <i class="fab fa-whatsapp"></i> Comprar via WhatsApp
+                        </a>
+                        <button class="btn" id="closeModalBtn">Continuar Navegando</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="modal.js"></script>
+</body>
+</html>
